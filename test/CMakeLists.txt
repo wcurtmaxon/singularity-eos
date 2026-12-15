@@ -16,6 +16,7 @@ add_executable(
   catch2_define.cpp
   eos_unit_test_helpers.hpp
   test_eos_ideal.cpp
+  test_eos_ideal_gas_radiation.cpp
   test_eos_gruneisen.cpp
   test_eos_jwl.cpp
   test_eos_davis.cpp

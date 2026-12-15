@@ -70,6 +70,8 @@ static constexpr const auto full_eos_list =
        ,
        EOSPAC
 #endif // SINGULARITY_USE_EOSPAC
+       ,
+       IdealGasRadiation
        >{};
 // modifiers that get applied to all eos's
 static constexpr const auto apply_to_all = al<ScaledEOS, ShiftedEOS>{};

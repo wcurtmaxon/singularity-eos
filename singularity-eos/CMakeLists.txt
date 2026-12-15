@@ -34,6 +34,7 @@ register_headers(
     eos/eos_variant.hpp
     eos/eos_stellar_collapse.hpp
     eos/eos_ideal.hpp
+    eos/eos_ideal_gas_radiation.hpp
     eos/eos_models.hpp
     eos/eos_mgusup.hpp
     eos/eos_powermg.hpp
